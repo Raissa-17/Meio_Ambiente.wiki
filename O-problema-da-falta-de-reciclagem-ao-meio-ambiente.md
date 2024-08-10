@@ -19,4 +19,11 @@ Sem a intervenção necessária, o ecossistema continuará decaindo. Resolver es
 
 ***
 
-Como fundadora do "Portal: Juntos contra a poluição". Foi decidido entre a fundadora e a vice-fundadora, que para mitigar esse obstáculo, iremos criar um site para impedir que a poluição continue e pressionar o governo de Minas Gerais, a tomar iniciativas e medidas para que a reciclagem seja frequente em nosso estado. 
+Como fundadora do "Portal: Juntos contra a poluição". Foi decidido entre a fundadora e a vice-fundadora, que para mitigar esse obstáculo, iremos criar um site para impedir que a poluição continue e pressionar o governo de Minas Gerais, a tomar iniciativas e medidas para que a reciclagem seja frequente em nosso estado. O nosso objetivo é conscientizar as pessoas a importancia da reciclagem. E caso se sentir motivado a apoiar essa causa, exigiremos do governo algumas medidas, como:
+
+   - Criação de programas de reciclagem em todas as cidades do estado de Minas Gerais;
+   - Estabelecer políticas de coleta seletiva obrigatória e redução de resíduos não recicláveis;
+   - Promover campanhas de conscientização sobre a importancia da reciclagem e o bem que faria ao meio ambiente;
+   - Investir em infraestrutura para reciclagem.
+
+E através dessa wiki, como fundadoras, venhamos com o comunicado que caso estiver interessado futuramente a apoiar o nosso projeto, em breve um site será feito e apresentado. Contamos com a sua ajuda. Juntos podemos parar com a poluição que, pela falta de reciclagem, causa o mal ao ecossistema e a vida humana.
