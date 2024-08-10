@@ -7,7 +7,7 @@ Para impedir que esses números cresçam a cada ano, é necessário que haja uma
 ***
 
 
-É possível observar que, atualmente, bilhões de pessoas em todo o mundo consomem e comprem todos os objetos. E todos esses objetos possuem algum tipo de plástico, metal, papel ou vidro.
+É possível observar que, atualmente, bilhões de pessoas em todo o mundo consomem e compram todos os objetos. E todos esses objetos possuem algum tipo de plástico, metal, papel ou vidro.
 Pela falta de conscientização, muitas dessas pessoas, que não reciclam esses materiais, acabam contribuindo para que esses resíduos terminem em um aterro sanitário. O pneu, por exemplo, demora cerca de 600 anos para se decompor!
 Um problema comum em algumas áreas é que muitos desses resíduos são queimados, liberando gases tóxicos e partículas no ar, o que contribui para a poluição atmosférica e prejudica a saúde pública.
 
