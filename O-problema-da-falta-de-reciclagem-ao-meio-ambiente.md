@@ -19,7 +19,7 @@ Sem a intervenção necessária, o ecossistema continuará decaindo. Resolver es
 
 ***
 
-Como fundadora do "Portal: Juntos contra a poluição". Foi decidido entre a fundadora e a vice fundadora, que para mitigar esse obstáculo, iremos criar um site para impedir que a poluição continue e pressionar o governo de Minas Gerais, a tomar iniciativas e medidas para que a reciclagem seja frequente em nosso estado. O nosso objetivo é conscientizar as pessoas a importância da reciclagem. E caso se sentir motivado a apoiar essa causa, exigiremos do governo algumas medidas, como:
+Como fundadora do "Portal: Juntos contra a poluição". Foi decidido entre a fundadora e a vice fundadora, que para mitigar esse obstáculo, iremos criar um site para impedir que a poluição continue e pressionar o governo de Minas Gerais - através de um abaixo-assinado -, a tomar iniciativas e medidas para que a reciclagem seja frequente em nosso estado. O nosso objetivo é conscientizar as pessoas a importância da reciclagem. E caso se sentir motivado a apoiar essa causa, exigiremos do governo algumas medidas, como:
 
    - Criação de programas de reciclagem em todas as cidades do estado de Minas Gerais;
    - Estabelecer políticas de coleta seletiva obrigatória e redução de resíduos não recicláveis;
