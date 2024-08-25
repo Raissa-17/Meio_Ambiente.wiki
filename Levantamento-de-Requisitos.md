@@ -5,17 +5,37 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 ***
 
 ## **REQUISITOS FUNCIONAIS:**
-* O site irá possuir um link que vá direto a um formulário para você inserir as suas informações - seu nome, e-mail e a sua cidade e estado - para participar da nossas ações de mobilização, como o abaixo-assinado;
+> Coleta e uso de dados:
+* O site irá possuir um link que vá direto a um formulário para você inserir as suas informações - seu nome, e-mail e a sua cidade e estado - para participar da nossas ações de mobilização, como o abaixo-assinado.
+> Páginas dedicadas ao meio ambiente:
+* O site irá conter uma página dedicada - menu: Notícias ambientais - a informações sobre temas ambientais relevantes. Incluindo noticias e novidades sobre o meio ambiente que vem acontecendo atualmente;
+* No final do menu Notícias ambientais, haverá uma área de contato para que os usuários possam enviar perguntas e comentários. Será um formulário bem simples, será adicionado o seu nome, e-mail e a mensagem.
+> Navegação:
 * No site atualizaremos periodicamente quantas pessoas participaram do nosso abaixo-assinado através dos e-mails coletados;
-* O site irá conter uma página dedicada a informações sobre temas ambientais relevantes. Incluindo noticias e novidades sobre o meio ambiente que vem acontecendo atualmente;
-* No final da página, haverá uma área de contato para que os usuários possam enviar perguntas e comentários. Será um formulário bem simples, será adicionado o seu nome, e-mail e a mensagem;
 * O site deve oferecer uma navegação intuitiva, com menus e links organizados. A interface será amigável, sendo acessível e fácil para todas as pessoas que possui diferentes níveis de experiência tecnológica.
 
 ## **REQUISITOS NÃO FUNCIONAIS:**
+> Compatibilidade:
 * O site será compatível com os principais navegadores (Chrome, Firefox, Safari, etc.) e dispositivos (desktop, tablets, smartphones);
+> Segurança e proteção de dados:
 * O site é bem protegido. O formulário haverá o reCAPTCHA do google para impedir que boots enviem spans;
 * O site possuirá um sistema de backup automático. Diariamente o backup será feito para garantir que os dados sejam facilmente recuperados em caso de falhas;
 * Haverá uma política de privacidade para informar aos nossos usuários de como os seus dados são coletados e armazenados. Ela será bem clara e acessível para todos;
+> Disponibilidade:
 * Estaremos comprometidos em manter o site atualizado e funcionando corretamente. Trabalhamos para garantir que o site esteja disponível 99% do tempo.
 
 ## **REQUISITOS DE INTERFACE:**
+> Estética Visual:
+* O nosso site será predominantemente azul e verde para transmitir uma sensação de natureza;
+* As fontes serão legíveis e modernas. Predominantemente da fonte Arial;
+* Haverá uma imagem da nossa logo em cima dos menus;
+* E haverá imagens relacionado ao meio ambiente - como imagens que estão em destaque nas notícias atualmente.
+
+> Organização das informações:
+* O layout é bem claro e organizado. Guiando os usuários intuitivamente para as áreas do site;
+* O menu será fixo no topo da pagina - abaixo da imagem da nossa logo - com link direto para as seções principais: "Inicio", "Abaixo-Assinado", "Notícias" e "Contato";
+* Os comentários ficarão no menu "Notícias". Haverá um espaço para as "Últimas notícias" e um espaço para "Comentários e Feedback", para que os usuários coloquem as suas mensagens e sugestões.
+
+***
+
+Conclusão:
