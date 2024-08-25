@@ -1,6 +1,6 @@
 Em um mundo onde enfrentamos desafios ambientais como a poluição, por exemplo, é importante entender e valorizar a reciclagem como um papel fundamental para o impedimento que este mal se alastre cada vez mais. Temos como objetivo, incentivar as pessoas a se unir para preservar o meio ambiente, e contar com o nosso abaixo-assinado para impulsionar o governo a tomar medidas necessárias - como citamos anteriormente em nossa primeira página.
 
-Este espaço foi criado para documentar e organizar os requisitos necessários para a construção do nosso site. Cada decisão será documentada aqui, e convidamos todos a compartilhar ideias e sugestões para que o site atenda todos os envolvidos..
+Este espaço foi criado para documentar e organizar os requisitos necessários para a construção do nosso site. Cada decisão será documentada aqui, e convidamos todos a compartilhar ideias e sugestões para que o site atenda todos os envolvidos.
 
 ***
 
@@ -39,4 +39,4 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 
 ***
 
-Conclusão:
+Em conclusão, os requisitos definidos para o site incluem uma interface amigável e acessível. Nosso objetivo é construir um site protegido, disponível na maior parte do tempo, compatível com todos os tipos de dispositivos e esteticamente agradável. O layout será claro e organizado, garantindo que a plataforma seja eficaz na promoção da conscientização e da ação em prol do meio ambiente. Continuaremos a documentar e ajustar os requisitos conforme necessário para assegurar que o site permaneça relevante e fiel aos objetivos propostos.
