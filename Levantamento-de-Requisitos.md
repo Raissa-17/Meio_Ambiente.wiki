@@ -11,7 +11,7 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 * O site irá conter uma página dedicada - menu: Notícias ambientais - a informações sobre temas ambientais relevantes. Incluindo noticias e novidades sobre o meio ambiente que vem acontecendo atualmente;
 * No final do menu Notícias ambientais, haverá uma área de contato para que os usuários possam enviar perguntas e comentários. Será um formulário bem simples, será adicionado o seu nome, e-mail e a mensagem.
 > Navegação:
-* No site atualizaremos periodicamente quantas pessoas participaram do nosso abaixo-assinado através dos e-mails coletados;
+* No site atualizaremos periodicamente quantas pessoas participaram do nosso abaixo-assinado através dos e-mails coletados. Embaixo do abaixo-assinado, haverá a nota de quantas pessoas assinaram até ao momento.
 * O site deve oferecer uma navegação intuitiva, com menus e links organizados. A interface será amigável, sendo acessível e fácil para todas as pessoas que possui diferentes níveis de experiência tecnológica.
 
 ## **REQUISITOS NÃO FUNCIONAIS:**
@@ -29,7 +29,8 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 * O nosso site será predominantemente azul e verde para transmitir uma sensação de natureza;
 * As fontes serão legíveis e modernas. Predominantemente da fonte Arial;
 * Haverá uma imagem da nossa logo em cima dos menus;
-* E haverá imagens relacionado ao meio ambiente - como imagens que estão em destaque nas notícias atualmente.
+* E haverá imagens relacionado ao meio ambiente - como imagens que estão em destaque nas notícias atualmente;
+* Incluiremos uma barra de pesquisas, para você pesquisar futuros abaixo-assinados.
 
 > Organização das informações:
 * O layout é bem claro e organizado. Guiando os usuários intuitivamente para as áreas do site;
