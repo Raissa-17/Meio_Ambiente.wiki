@@ -40,3 +40,10 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 ***
 
 Em conclusão, os requisitos definidos para o site incluem uma interface amigável e acessível. Nosso objetivo é construir um site seguro, disponível na maior parte do tempo, compatível com todos os tipos de dispositivos e esteticamente agradável. O layout será claro e organizado, garantindo que a plataforma seja eficaz na promoção da conscientização e da ação em prol do meio ambiente. Continuaremos a documentar e ajustar os requisitos conforme necessário para assegurar que o site permaneça relevante e fiel aos objetivos propostos.
+
+***
+
+|   ID          |   Descrição   |  Entrada      | Saída         | Pré-Condições |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
