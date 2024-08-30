@@ -6,7 +6,7 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 
 ## **REQUISITOS FUNCIONAIS:**
 > Coleta e uso de dados:
-* O site irá possuir um link que vá direto a um formulário para você inserir as suas informações - seu nome, e-mail e a sua cidade e estado - para participar da nossas ações de mobilização, como o abaixo-assinado.
+* O site irá possuir um link que vá direto a um formulário para você inserir as suas informações - seu nome, e-mail e a sua cidade e estado - para participar da nossas ações de mobilização, como o abaixo-assinado. 
 > Páginas dedicadas ao meio ambiente:
 * O site irá conter uma página dedicada - menu: Notícias ambientais - a informações sobre temas ambientais relevantes. Incluindo noticias e novidades sobre o meio ambiente que vem acontecendo atualmente;
 * No final do menu Notícias ambientais, haverá uma área de contato para que os usuários possam enviar perguntas e comentários. Será um formulário bem simples, será adicionado o seu nome, e-mail e a mensagem.
@@ -43,7 +43,7 @@ Em conclusão, os requisitos definidos para o site incluem uma interface amigáv
 
 ***
 
-|   ID          |   Descrição   |  Entrada      | Saída         | Pré-Condições |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+|   Descrição      |  Entrada                        | Saída         | Pré-Condições       |
+| -------------    | ------------------------------- | ------------- | ------------------- |
+| Abaixo-assinado  | Nome, e-mail, cidade e estado   | Inscrição     | Formulário Google  |
+| Content Cell     | Content Cell                    | Content Cell  | Content Cell        |
