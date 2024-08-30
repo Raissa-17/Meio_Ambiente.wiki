@@ -1,3 +1,7 @@
+oi, em relação a tabela da wiki que estou fazendo. Tem a entrada, a saida e o pré-condições. Pode me dizer se a afirmção a seguir está correta?
+
+***
+
 Em um mundo onde enfrentamos desafios ambientais como a poluição, por exemplo, é importante entender e valorizar a reciclagem como um papel fundamental para o impedimento que este mal se alastre cada vez mais. Temos como objetivo, incentivar as pessoas a se unir para preservar o meio ambiente, e contar com o nosso abaixo-assinado para impulsionar o governo a tomar medidas necessárias - como citamos anteriormente em nossa primeira página.
 
 Este espaço foi criado para documentar e organizar os requisitos necessários para a construção do nosso site. Cada decisão será documentada aqui, e convidamos todos a compartilhar ideias e sugestões para que o site atenda todos os envolvidos.
@@ -9,8 +13,8 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 * O site irá possuir um link que vá direto a um formulário para você inserir as suas informações - seu nome, e-mail e a sua cidade e estado - para participar da nossas ações de mobilização, como o abaixo-assinado. 
 > Páginas dedicadas ao meio ambiente:
 * O site irá conter uma página dedicada - menu: Notícias ambientais - a informações sobre temas ambientais relevantes. Incluindo noticias e novidades sobre o meio ambiente que vem acontecendo atualmente;
-* No final do menu Notícias ambientais, haverá uma área de contato para que os usuários possam enviar perguntas e comentários. Será um formulário bem simples, será adicionado o seu nome, e-mail e a mensagem.
 > Navegação:
+---
 * No site atualizaremos periodicamente quantas pessoas participaram do nosso abaixo-assinado através dos e-mails coletados. Embaixo do abaixo-assinado, haverá a nota de quantas pessoas assinaram até ao momento.
 * O site deve oferecer uma navegação intuitiva, com menus e links organizados. A interface será amigável, sendo acessível e fácil para todas as pessoas que possui diferentes níveis de experiência tecnológica.
 
@@ -42,8 +46,10 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 Em conclusão, os requisitos definidos para o site incluem uma interface amigável e acessível. Nosso objetivo é construir um site seguro, disponível na maior parte do tempo, compatível com todos os tipos de dispositivos e esteticamente agradável. O layout será claro e organizado, garantindo que a plataforma seja eficaz na promoção da conscientização e da ação em prol do meio ambiente. Continuaremos a documentar e ajustar os requisitos conforme necessário para assegurar que o site permaneça relevante e fiel aos objetivos propostos.
 
 ***
+## REQUISITOS FUNCIONAIS:
 
-|   Descrição      |  Entrada                        | Saída         | Pré-Condições       |
-| -------------    | ------------------------------- | ------------- | ------------------- |
-| Abaixo-assinado  | Nome, e-mail, cidade e estado   | Inscrição     | Formulário Google  |
-| Content Cell     | Content Cell                    | Content Cell  | Content Cell        |
+|   Descrição                   |  Entrada                        | Saída                                     | Pré-Condições                           | 
+| -------------                 | ------------------------------- | -------------                             | --------------------------------------  |
+| Abaixo-assinado               | Nome, e-mail, cidade e estado   | Inscrição                                 | O Formulário Google deve ser preenchido |
+| Menu: Notícias Ambientais     | Notícias e Novidades            | Lista de postagens sobre o meio ambiente  | Navegação na página principal e selecionar o menu |
+|Contagem de assinatura         | Dados dos assinantes            | Número total de assinaturas               | Formulário preenchido
