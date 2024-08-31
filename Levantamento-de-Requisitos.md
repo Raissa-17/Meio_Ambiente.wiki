@@ -49,7 +49,9 @@ Em conclusão, os requisitos definidos para o site incluem uma interface amigáv
 | Pesquisas de abaixo-assinados | Pesquisar na barra de pesquisa  | Resultado da pesquisa                     | Barra de pesquisas |
 
 ## REQUISITOS NÃO FUNCIONAIS:
-|   Descrição                   |  Entrada                        | Saída                                     | Pré-Condições                           |
+
+|   Descrição                   |  Entrada                        | Saída                                     | Pré-Condições                           | 
+| -------------                 | ------------------------------- | -------------                             | --------------------------------------  |
 | Proteção contra boots no formulário | Usuário acessando o formulário | Redução de spam por bots | Implementação do reCAPTCHA do Google |
 | Compatibilidade | Acesso ao site através do Chrome, Firefox, Safari, etc.). Através dos dispositivos: desktop, tablets, smartphones | Site acessível e funcional | Testes de compatibilidade realizados |
 | Backup automático | Operações do site realizadas diariamente | Dados salvos | Sistema de backup configurado |
