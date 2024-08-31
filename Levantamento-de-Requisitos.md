@@ -6,7 +6,7 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 
 ## **REQUISITOS FUNCIONAIS:**
 > Coleta e uso de dados:
-* O site irá possuir um link que vá direto a um formulário para você inserir as suas informações - seu nome, e-mail e a sua cidade e estado - para participar da nossas ações de mobilização, como o abaixo-assinado. 
+* O site irá possuir um link que vá direto a um formulário para você inserir as suas informações - seu nome, e-mail e a sua cidade e estado - para participar da nossas ações de mobilização, como o abaixo-assinado;
 > Páginas dedicadas ao meio ambiente:
 * O site irá conter uma página dedicada - menu: Notícias ambientais - a informações sobre temas ambientais relevantes. Incluindo noticias e novidades sobre o meio ambiente que vem acontecendo atualmente;
 > Navegação:
