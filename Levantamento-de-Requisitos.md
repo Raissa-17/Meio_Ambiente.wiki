@@ -17,29 +17,21 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 ---
 * No site atualizaremos periodicamente quantas pessoas participaram do nosso abaixo-assinado através dos e-mails coletados. Embaixo do abaixo-assinado, haverá a nota de quantas pessoas assinaram até ao momento.
 * O site deve oferecer uma navegação intuitiva, com menus e links organizados. A interface será amigável, sendo acessível e fácil para todas as pessoas que possui diferentes níveis de experiência tecnológica.
+* Incluiremos uma barra de pesquisas, para você pesquisar futuros abaixo-assinados
 
 ## **REQUISITOS NÃO FUNCIONAIS:**
 > Compatibilidade:
-* O site será compatível com os principais navegadores (Chrome, Firefox, Safari, etc.) e dispositivos (desktop, tablets, smartphones);
+* O site será compatível com os principais navegadores (Chrome, Firefox, Safari, etc.) e dispositivos ();
 > Segurança e proteção de dados:
 * O site é bem protegido. O formulário haverá o reCAPTCHA do google para impedir que boots enviem spans;
 * O site possuirá um sistema de backup automático. Diariamente o backup será feito para garantir que os dados sejam facilmente recuperados em caso de falhas;
 * Haverá uma política de privacidade para informar aos nossos usuários de como os seus dados são coletados e armazenados. Ela será bem clara e acessível para todos;
-> Disponibilidade:
-* Estaremos comprometidos em manter o site atualizado e funcionando corretamente. Trabalhamos para garantir que o site esteja disponível 99% do tempo.
-
-## **REQUISITOS DE INTERFACE:**
-> Estética Visual:
+> Design e usabilidade:
 * O nosso site será predominantemente azul e verde para transmitir uma sensação de natureza;
-* As fontes serão legíveis e modernas. Predominantemente da fonte Arial;
+* As fontes serão legíveis e modernas;
 * Haverá uma imagem da nossa logo em cima dos menus;
-* E haverá imagens relacionado ao meio ambiente - como imagens que estão em destaque nas notícias atualmente;
-* Incluiremos uma barra de pesquisas, para você pesquisar futuros abaixo-assinados.
+* E haverá imagens relacionado ao meio ambiente - como imagens que estão em destaque nas notícias atualmente.
 
-> Organização das informações:
-* O layout é bem claro e organizado. Guiando os usuários intuitivamente para as áreas do site;
-* O menu será fixo no topo da pagina - abaixo da imagem da nossa logo - com link direto para as seções principais: "Inicio", "Abaixo-Assinado", "Notícias" e "Contato";
-* Os comentários ficarão no menu "Notícias". Haverá um espaço para as "Últimas notícias" e um espaço para "Comentários e Feedback", para que os usuários coloquem as suas mensagens e sugestões.
 
 ***
 
@@ -54,3 +46,15 @@ Em conclusão, os requisitos definidos para o site incluem uma interface amigáv
 | Menu: Notícias Ambientais     | Notícias e Novidades            | Lista de postagens sobre o meio ambiente  | Navegação na página principal e selecionar o menu |
 |Contagem de assinatura         | Dados dos assinantes            | Número total de assinaturas               | recebimento de todas as assinaturas |
 | Acesso do usuário ao site     | Organização de menus e links    | Interface amigável                        | Usuário com diferentes níveis de experiência tecnológica |
+| Pesquisas de abaixo-assinados | Pesquisar na barra de pesquisa  | Resultado da pesquisa                     | Barra de pesquisas |
+
+## REQUISITOS NÃO FUNCIONAIS:
+|   Descrição                   |  Entrada                        | Saída                                     | Pré-Condições                           |
+| Proteção contra boots no formulário | Usuário acessando o formulário | Redução de spam por bots | Implementação do reCAPTCHA do Google |
+| Compatibilidade | Acesso ao site através do Chrome, Firefox, Safari, etc.). Através dos dispositivos: desktop, tablets, smartphones | Site acessível e funcional | Testes de compatibilidade realizados |
+| Backup automático | Operações do site realizadas diariamente | Dados salvos | Sistema de backup configurado |
+| Política de privacidade | Informações sobre coleta e armazenamento de dados | Política de privacidade clara e acessível | Elaboração da política de privacidade |
+| Design | Escolha de cores para o design | Site com cores verdes e azuis | Definição do esquema de cores |
+| Logo em cima dos menus | Design da página e localização da logo | Logo visível acima dos menus| Inclusão da imagem da logo no design |
+| Imagens relacionadas ao meio ambiente em destaque | Imagem sobre temas ambientais | Imagens em destaque no site | Seleção de imagens relevantes |
+| Fontes legíveis e modernas | Aplicação das fontes no design | Textos exibidos em fontes legíveis modernas | Seleção das fontes |
