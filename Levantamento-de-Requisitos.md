@@ -21,7 +21,7 @@ Este espaço foi criado para documentar e organizar os requisitos necessários p
 | Menu: Notícias Ambientais     | Notícias e Novidades            | Lista de postagens sobre o meio ambiente  | Navegação na página principal e selecionar o menu |
 |Contagem de assinatura         | Dados dos assinantes            | Número total de assinaturas               | recebimento de todas as assinaturas |
 | Acesso do usuário ao site     | Organização de menus e links    | Interface amigável                        | Usuário com diferentes níveis de experiência tecnológica |
-| Pesquisas de abaixo-assinados | Pesquisar na barra de pesquisa  | Resultado da pesquisa                     | Barra de pesquisas |
+| Pesquisas de abaixo-assinados | Pesquisar na barra de pesquisa  | Resultado da pesquisa                     | incluir a barra de pesquisas no design |
 
 ***
 
