@@ -52,4 +52,5 @@ Em conclusão, os requisitos definidos para o site incluem uma interface amigáv
 | -------------                 | ------------------------------- | -------------                             | --------------------------------------  |
 | Abaixo-assinado               | Nome, e-mail, cidade e estado   | Inscrição                                 | O Formulário Google deve ser preenchido |
 | Menu: Notícias Ambientais     | Notícias e Novidades            | Lista de postagens sobre o meio ambiente  | Navegação na página principal e selecionar o menu |
-|Contagem de assinatura         | Dados dos assinantes            | Número total de assinaturas               | Formulário preenchido
+|Contagem de assinatura         | Dados dos assinantes            | Número total de assinaturas               | recebimento de todas as assinaturas |
+| Acesso do usuário ao site     | Organização de menus e links    | Interface amigável                        | Usuário com diferentes níveis de experiência tecnológica |
